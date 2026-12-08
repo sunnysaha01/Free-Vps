@@ -1,12 +1,1 @@
-{
-  "name": "My_pc",
-  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
-  "features": {
-    "ghcr.io/devcontainers/features/desktop-lite:1": {}
-  },
-  "forwardPorts": [6080],
-  "hostRequirements": { "cpus": 4 }
-}
 
-🔑 Desktop password: sunny@9191
-🌐 Open port 6080 in the Ports tab (globe icon) → Connect
